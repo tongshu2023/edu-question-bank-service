@@ -1,0 +1,6 @@
+﻿"id","type","difficulty","knowledge_point","question","options","answer","explanation"
+"PY-001","single","入门","变量与数据类型","Python 中用于保存文本的数据类型通常是哪个？","int | str | bool | list","str","str 表示字符串类型，常用于保存文本。"
+"PY-002","single","入门","条件判断","在 Python 中，哪个关键字用于表示“否则如果”？","elseif | elif | else if | then","elif","Python 使用 elif 表示多分支条件判断。"
+"PY-003","true_false","入门","循环结构","for 循环常用于遍历列表、字符串等序列。","","正确","for 循环适合逐个访问序列中的元素。"
+"PY-004","short","基础","函数定义","请写出定义函数时使用的关键字。","","def","Python 使用 def 关键字定义函数。"
+"PY-005","single","基础","列表基础","以下哪个方法通常用于向列表末尾添加元素？","push | append | addLast | insertEnd","append","append 方法会把新元素追加到列表末尾。"

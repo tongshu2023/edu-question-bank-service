@@ -1,0 +1,52 @@
+[
+  {
+    "id": "PY-001",
+    "type": "single",
+    "difficulty": "入门",
+    "knowledgePoint": "变量与数据类型",
+    "question": "Python 中用于保存文本的数据类型通常是哪个？",
+    "options": ["int", "str", "bool", "list"],
+    "answer": "str",
+    "explanation": "str 表示字符串类型，常用于保存文本。"
+  },
+  {
+    "id": "PY-002",
+    "type": "single",
+    "difficulty": "入门",
+    "knowledgePoint": "条件判断",
+    "question": "在 Python 中，哪个关键字用于表示“否则如果”？",
+    "options": ["elseif", "elif", "else if", "then"],
+    "answer": "elif",
+    "explanation": "Python 使用 elif 表示多分支条件判断。"
+  },
+  {
+    "id": "PY-003",
+    "type": "true_false",
+    "difficulty": "入门",
+    "knowledgePoint": "循环结构",
+    "question": "for 循环常用于遍历列表、字符串等序列。",
+    "options": [],
+    "answer": "正确",
+    "explanation": "for 循环适合逐个访问序列中的元素。"
+  },
+  {
+    "id": "PY-004",
+    "type": "short",
+    "difficulty": "基础",
+    "knowledgePoint": "函数定义",
+    "question": "请写出定义函数时使用的关键字。",
+    "options": [],
+    "answer": "def",
+    "explanation": "Python 使用 def 关键字定义函数。"
+  },
+  {
+    "id": "PY-005",
+    "type": "single",
+    "difficulty": "基础",
+    "knowledgePoint": "列表基础",
+    "question": "以下哪个方法通常用于向列表末尾添加元素？",
+    "options": ["push", "append", "addLast", "insertEnd"],
+    "answer": "append",
+    "explanation": "append 方法会把新元素追加到列表末尾。"
+  }
+]

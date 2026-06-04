@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>资料转题库交付服务</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #18212f;
+      --muted: #5c6678;
+      --line: #d9dee8;
+      --paper: #f7f8fb;
+      --brand: #116b5f;
+      --brand-2: #d24b31;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Microsoft YaHei", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--line);
+    }
+    .wrap {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(320px, .9fr);
+      gap: 36px;
+      padding: 56px 0 44px;
+      align-items: center;
+    }
+    h1 {
+      font-size: clamp(34px, 5vw, 58px);
+      line-height: 1.08;
+      margin: 0 0 18px;
+      letter-spacing: 0;
+    }
+    h2 { font-size: 26px; margin: 0 0 18px; }
+    h3 { font-size: 18px; margin: 0 0 8px; }
+    p { margin: 0 0 14px; color: var(--muted); }
+    .lead { font-size: 19px; max-width: 720px; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+    .btn {
+      border: 1px solid var(--brand);
+      background: var(--brand);
+      color: #fff;
+      padding: 11px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+    }
+    .btn.secondary {
+      background: transparent;
+      color: var(--brand);
+    }
+    .proof {
+      background: #eef6f4;
+      border: 1px solid #bddbd5;
+      padding: 18px;
+      border-radius: 8px;
+    }
+    .proof strong { color: var(--brand); }
+    section { padding: 42px 0; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px;
+    }
+    .price {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--brand-2);
+      margin: 10px 0;
+    }
+    .sample {
+      display: grid;
+      grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+      gap: 18px;
+      align-items: start;
+    }
+    textarea {
+      width: 100%;
+      min-height: 230px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px;
+      resize: vertical;
+      font: inherit;
+      background: #fff;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      display: block;
+    }
+    thead, tbody, tr { display: table; width: 100%; table-layout: fixed; }
+    th, td {
+      border-bottom: 1px solid var(--line);
+      padding: 10px;
+      text-align: left;
+      vertical-align: top;
+      font-size: 14px;
+      word-break: break-word;
+    }
+    th { background: #edf1f7; }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      counter-reset: step;
+    }
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--brand);
+      color: #fff;
+      display: inline-grid;
+      place-items: center;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    footer {
+      padding: 28px 0;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+    }
+    @media (max-width: 840px) {
+      .hero, .sample { grid-template-columns: 1fr; }
+      .grid, .steps { grid-template-columns: 1fr; }
+      section { padding: 30px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap hero">
+      <div>
+        <h1>把讲义、真题、课件快速变成可用题库</h1>
+        <p class="lead">面向教培机构、老师和知识付费团队。你提供资料，我们交付 Excel/JSON 题库、答案解析、知识点标签和网页练习样例。</p>
+        <div class="actions">
+          <a class="btn" href="#pricing">查看首单报价</a>
+          <a class="btn secondary" href="samples/question-bank-sample.csv">下载样例 CSV</a>
+        </div>
+      </div>
+      <div class="proof">
+        <h2>24 小时内交付首版</h2>
+        <p><strong>适合：</strong>题库整理、课程练习、考前刷题、内部测评、知识点复习。</p>
+        <p><strong>交付：</strong>题干、选项、答案、解析、难度、知识点、导入格式。</p>
+        <p><strong>首单：</strong>199 元起，用一份材料跑通后再批量合作。</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="wrap grid">
+        <div class="card">
+          <h3>资料很乱也能做</h3>
+          <p>PDF、Word、PPT、截图文字、历史真题都可以先做试样，确认格式后批量处理。</p>
+        </div>
+        <div class="card">
+          <h3>不是只生成题目</h3>
+          <p>同时整理知识点、难度、答案、解析，方便老师二次修改和导入系统。</p>
+        </div>
+        <div class="card">
+          <h3>先交付再产品化</h3>
+          <p>前期按单收费，积累真实样例和客户需求，再升级成上传式工具。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo">
+      <div class="wrap sample">
+        <div>
+          <h2>样例输入</h2>
+          <p>把课程材料粘进来，首版会生成结构化题库。当前 demo 展示固定样例，正式交付会按你的资料定制。</p>
+          <textarea>主题：Python 基础入门
+
+知识点：变量与数据类型、条件判断、循环结构、函数定义、列表基础。
+
+教学目标：学生能够读懂简单 Python 程序，能够使用变量、条件判断和循环解决基础问题，并能写出简单函数。</textarea>
+        </div>
+        <div>
+          <h2>样例输出</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>知识点</th>
+                <th>题目</th>
+                <th>答案</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>变量与数据类型</td>
+                <td>Python 中用于保存文本的数据类型通常是哪个？</td>
+                <td>str</td>
+              </tr>
+              <tr>
+                <td>条件判断</td>
+                <td>哪个关键字用于表示“否则如果”？</td>
+                <td>elif</td>
+              </tr>
+              <tr>
+                <td>循环结构</td>
+                <td>for 循环常用于遍历列表、字符串等序列。</td>
+                <td>正确</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="actions">
+            <a class="btn secondary" href="samples/question-bank-sample.json">下载 JSON 样例</a>
+            <a class="btn secondary" href="samples/question-bank-sample.csv">下载 CSV 样例</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="wrap">
+        <h2>首单报价</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>体验版</h3>
+            <div class="price">199 元</div>
+            <p>10 页以内资料，生成 30 道题，含答案和简单解析。</p>
+          </div>
+          <div class="card">
+            <h3>标准版</h3>
+            <div class="price">499 元</div>
+            <p>50 页以内资料，生成 150 道题，含知识点、难度、解析和 Excel/JSON。</p>
+          </div>
+          <div class="card">
+            <h3>机构版</h3>
+            <div class="price">999 元起</div>
+            <p>批量资料、题型比例、系统导入字段、网页练习版按需定制。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>交付流程</h2>
+        <div class="steps">
+          <div class="card step"><h3>发资料</h3><p>发送 PDF、Word、PPT、真题或讲义。</p></div>
+          <div class="card step"><h3>确认格式</h3><p>确认题型、难度、知识点和导入字段。</p></div>
+          <div class="card step"><h3>交付样例</h3><p>先交付 5-10 道样例题，确认风格。</p></div>
+          <div class="card step"><h3>批量完成</h3><p>交付完整题库、答案解析和可编辑文件。</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">资料转题库交付服务 | 首单目标：用一份真实资料跑通付费闭环</div>
+  </footer>
+</body>
+</html>
