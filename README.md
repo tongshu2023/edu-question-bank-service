@@ -34,3 +34,15 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\generate-sample.ps
 ```powershell
 node .\scripts\generate-traffic-pages.mjs
 ```
+
+安装每日自动维护任务：
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\install-daily-maintenance-task.ps1
+```
+
+手动运行维护：
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\daily-maintenance.ps1
+```
