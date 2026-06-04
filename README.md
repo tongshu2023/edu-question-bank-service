@@ -28,3 +28,9 @@ index.html
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\generate-sample.ps1
 ```
+
+生成自动入站获客页面：
+
+```powershell
+node .\scripts\generate-traffic-pages.mjs
+```
